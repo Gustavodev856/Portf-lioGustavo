@@ -2,6 +2,8 @@ import React from "react";
 import LivrariaImage from "../assets/Livraria-Infinite.png";
 import CareerAIImage from "../assets/career-ai-analyzer.png";
 import DiagHelperImage from "../assets/diag-helper.png";
+import Spotify from "../assets/Spotify.png"
+import CardapioHouse from "../assets/CardapioHouse.png"
 
 const projects = [
   {
@@ -28,6 +30,24 @@ const projects = [
     image: DiagHelperImage,
     github: "https://github.com/LevisgtonEustaquio/diag-helper",
   },
+  {
+    name: "Replica Spotify",
+    description:
+      "Projeto de replicação do Spotify usando HTML, Css e Bootstrap, focado em design responsivo e interativo.",
+      tech: ["HTML", "CSS", "Bootstrap"],
+      image: Spotify,
+      github: "https://github.com/Gustavodev856/replica-spotify/tree/main",
+      live: "https://phenomenal-mooncake-edfffe.netlify.app/"
+  },
+  {
+  name: "Cardápio House",
+  description:
+    "Projeto de site de cardápio online/landing page, criado com React e TailwindCSS e focado em design responsivo para apresentar opções de pratos e informações de contato.",
+  tech: ["React", "TailwindCSS", "JavaScript"],
+  image: CardapioHouse, // importe sua imagem de preview aqui
+  github: "https://github.com/Gustavodev856/Cardapio-HamburguerHouse",
+  live: "https://cardapio-house.netlify.app/"
+}
 ];
 
 export default function Projects() {
@@ -48,7 +68,7 @@ export default function Projects() {
               alt={project.name}
               className="w-full h-48 object-cover transition-filter duration-300 hover:brightness-90"
             />
-            <div className="absolute inset-0 bg-purple-500 opacity-0 rounded-2xl transition-opacity hover:opacity-20"></div>
+            <div className="pointer-events-none absolute inset-0 bg-purple-500 opacity-0 rounded-2xl transition-opacity hover:opacity-20"></div>
 
             <div className="p-5">
               <h3 className="text-xl font-semibold text-white">{project.name}</h3>
@@ -74,6 +94,18 @@ export default function Projects() {
                     className="bg-gray-700 text-gray-200 px-3 py-1 text-sm font-semibold rounded-lg transition-colors hover:bg-gray-600"
                   >
                     Ver Código
+                  </a>
+                </div>
+              )}
+              {project.live && (
+                <div className="mt-4">
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-purple-600 text-white px-3 py-1 text-sm font-semibold rounded-lg transition-colors hover:bg-purple-500"
+                  >
+                    Ver Live
                   </a>
                 </div>
               )}

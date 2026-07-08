@@ -19,11 +19,13 @@ export default function About() {
   return (
     <div
       ref={ref}
-      className={`max-w-3xl mx-auto p-12 bg-white/5 rounded-2xl shadow-lg transition-all duration-[1000ms] ease-out ${
-        visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-      }`}
+      className={`max-w-3xl mx-auto p-12 bg-white/5 rounded-2xl shadow-lg transition-all duration-[1200ms] ease-out
+        ${visible
+          ? "opacity-100 blur-0 scale-100"
+          : "opacity-0 blur-xl scale-105"
+        }`}
     >
-      <h2 className="text-4xl md:text-5xl mb-8 text-center text-purple-300 font-sedgwick tracking-wide drop-shadow-md">
+      <h2 className="font-cursive text-4xl md:text-5xl mb-8 text-center text-purple-300 font-sedgwick tracking-wide drop-shadow-md">
         Quem sou
       </h2>
 

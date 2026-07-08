@@ -1,5 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&display=swap');
+
 @import "tailwindcss";
+
+.font-cursive {
+  font-family: 'Sedgwick Ave Display', cursive;
+}
 
 /* #root {
   max-width: 1280px;
